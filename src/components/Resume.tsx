@@ -61,7 +61,7 @@ export default function Resume({ onBack }: ResumeProps) {
                 UCHENNA <br /> EBUBE DAVID
               </h1>
               <p className="text-xl font-medium text-slate-500 uppercase tracking-widest">
-                AI Developer | Full-Stack Engineer
+                UI/UX Designer | Full-Stack Engineer
               </p>
             </div>
             <div className="flex flex-col gap-2 text-sm font-medium text-slate-600">
@@ -84,13 +84,14 @@ export default function Resume({ onBack }: ResumeProps) {
         <section className="mb-12">
           <h2 className="text-xs uppercase tracking-[0.3em] font-bold text-slate-400 mb-4">Professional Summary</h2>
           <p className="text-lg leading-relaxed text-slate-700">
-            AI Developer and full-stack engineer experienced building secure AI backends and multi-role platforms. At Cyber Sentinel, I developed backend services for a deepfake detection system; I also built ALLFIX Services Xpress, a service marketplace with WhatsApp integration. My toolkit includes Next.js, TypeScript, React 18, Supabase with Row Level Security, PostgreSQL, NestJS, Python, and AWS.
+            UI/UX Designer and full-stack engineer experienced shaping user-focused digital products and building secure, multi-role platforms. At Cyber Sentinel, I developed backend services for a deepfake detection system; I also built ALLFIX Services Xpress, a service marketplace with WhatsApp integration. My toolkit includes product design alongside Next.js, TypeScript, React 18, Supabase with Row Level Security, PostgreSQL, NestJS, Python, and AWS.
           </p>
         </section>
 
         <section className="mb-12 rounded-2xl border border-slate-200 bg-slate-50 p-6 md:p-8">
-          <h2 className="text-xs uppercase tracking-[0.3em] font-bold text-slate-400 mb-5">Full-Stack Engineering</h2>
+          <h2 className="text-xs uppercase tracking-[0.3em] font-bold text-slate-400 mb-5">UI/UX Design & Full-Stack Engineering</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-x-10 gap-y-5 text-sm text-slate-700 leading-relaxed">
+            <p><strong className="text-slate-900">UI/UX design:</strong> Shape clear user journeys, organize information and interaction patterns, and design responsive interfaces around real product needs.</p>
             <p><strong className="text-slate-900">AI development:</strong> LLM API integrations and AI-assisted development workflows; backend engineering for an AI deepfake-detection product.</p>
             <p><strong className="text-slate-900">Backend & access control:</strong> Next.js, TypeScript, NestJS, Supabase, PostgreSQL, Row Level Security, modular services, dependency injection, REST and GraphQL APIs, and multi-role access testing.</p>
             <p><strong className="text-slate-900">Frontend:</strong> React.js 18, Zustand, Ant Design, Storybook, i18next, Styled Components, CSS, HTML, and React Hooks.</p>
@@ -107,7 +108,7 @@ export default function Resume({ onBack }: ResumeProps) {
             </div>
             <a href="https://www.allfixservicexpress.com.ng/" target="_blank" rel="noopener noreferrer" className="text-sm font-semibold text-emerald-700 hover:underline">View live platform ↗</a>
           </div>
-          <p className="text-sm leading-relaxed text-slate-700 mb-3">Built a multi-service platform that brings together service requests, verified vendors, property and vehicle listings, and work-gallery discovery.</p>
+          <p className="text-sm leading-relaxed text-slate-700 mb-3">Built a multi-service platform that brings together service requests, verified vendors, property and vehicle listings, and work-gallery discovery. Designed the experience to make these different journeys and next steps clear for customers and service providers.</p>
           <ul className="text-sm text-slate-700 space-y-2 list-disc pl-5">
             <li>Integrated WhatsApp contact flows so customers can reach ALLFIX directly from the platform.</li>
             <li>Designed marketplace journeys for customer service requests, verified provider discovery, and property and vehicle listings.</li>
@@ -120,6 +121,10 @@ export default function Resume({ onBack }: ResumeProps) {
             <section>
               <h2 className="text-xs uppercase tracking-[0.3em] font-bold text-slate-400 mb-6">Core Technologies</h2>
               <div className="space-y-6">
+                <div>
+                  <h3 className="text-xs font-bold uppercase text-slate-900 mb-2">UI/UX Design</h3>
+                  <p className="text-sm text-slate-600 leading-relaxed">User journeys, information architecture, interaction design, responsive interfaces, visual hierarchy, usability-focused product design</p>
+                </div>
                 <div>
                   <h3 className="text-xs font-bold uppercase text-slate-900 mb-2">Languages</h3>
                   <p className="text-sm text-slate-600 leading-relaxed">Swift, Objective-C, Kotlin, Dart, Java, TypeScript, JavaScript, Python, Rust, Go, C, Solidity, PHP, Ruby, Bash, SQL, HTML5</p>
@@ -150,6 +155,9 @@ export default function Resume({ onBack }: ResumeProps) {
             <section>
               <h2 className="text-xs uppercase tracking-[0.3em] font-bold text-slate-400 mb-6">Competencies</h2>
               <ul className="text-sm text-slate-600 space-y-2">
+                <li>UI/UX Design & User Journey Mapping</li>
+                <li>Information Architecture & Interaction Design</li>
+                <li>Responsive Interface Design</li>
                 <li>iOS & Android App Development (Native & Cross-Platform)</li>
                 <li>Penetration Testing</li>
                 <li>Red Team Operations</li>
