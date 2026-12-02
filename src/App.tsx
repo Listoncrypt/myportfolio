@@ -17,6 +17,7 @@ import {
 import { useState, useEffect, ReactNode } from "react";
 import Resume from "./components/Resume";
 import Terminal from "./components/Terminal";
+import GlitchingName from "./components/GlitchingName";
 
 interface ShelfItem {
   name: string;
@@ -344,7 +345,7 @@ export default function App() {
                   <h1 className="text-[12vw] md:text-[8vw] lg:text-[7vw] font-display font-extrabold leading-[0.9] tracking-tighter mb-12">
                     HEY, I'M <br />
                     <span className="text-stroke">UCHENNA</span> <br />
-                    EBUBE
+                    <GlitchingName />
                   </h1>
                 </motion.div>
 

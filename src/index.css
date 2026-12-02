@@ -48,3 +48,61 @@
 .custom-cursor {
   mix-blend-mode: difference;
 }
+
+.glitching-name {
+  position: relative;
+  display: inline-block;
+  min-width: 6ch;
+  font-style: italic;
+  white-space: nowrap;
+}
+
+.glitching-name.is-glitching {
+  animation: name-glitch 420ms steps(2, end) both;
+}
+
+.glitching-name.is-glitching::before,
+.glitching-name.is-glitching::after {
+  content: attr(data-text);
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.glitching-name.is-glitching::before {
+  color: var(--color-accent);
+  clip-path: inset(0 0 48% 0);
+  transform: translateX(0.035em);
+}
+
+.glitching-name.is-glitching::after {
+  color: #78e6ff;
+  clip-path: inset(55% 0 0 0);
+  transform: translateX(-0.035em);
+}
+
+.glitching-name__cursor {
+  display: inline-block;
+  margin-left: 0.035em;
+  font-style: normal;
+  animation: cursor-blink 850ms steps(2, start) infinite;
+}
+
+@keyframes name-glitch {
+  0% { transform: skewX(0); }
+  25% { transform: skewX(-5deg) translateX(0.025em); }
+  50% { transform: skewX(4deg) translateX(-0.02em); }
+  75% { transform: skewX(-2deg); }
+  100% { transform: skewX(0); }
+}
+
+@keyframes cursor-blink {
+  to { visibility: hidden; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .glitching-name.is-glitching,
+  .glitching-name__cursor {
+    animation: none;
+  }
+}
